@@ -17,6 +17,17 @@ Python/OpenCV video inspection tool developed for the FootfallCam AI evaluation 
 - `Q` - Quit
 - `Left Mouse Click` - Display the selected XY coordinate
 
+## Usage
+Place the provided video file in the project folder and name it:
+
+sample.mp4
+
+Then run:
+
+python viewer.py
+
+The provided sample video is not included in this repository.
+
 ## Requirements
 
 - Python 3
@@ -26,3 +37,15 @@ Install the required package with:
 
 ```bash
 pip install -r requirements.txt
+```
+
+## Usage
+Place the provided video file in the project folder and name it:
+
+sample.mp4
+
+Then run:
+
+python viewer.py
+
+The provided sample video is not included in this repository.
